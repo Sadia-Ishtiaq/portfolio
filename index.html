@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadia Ishtiaq | Full Stack Developer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Sadia Ishtiaq, a motivated Full Stack Developer & Computer Science Graduate specializing in React, Node.js, Python, and AI integration.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for beautiful icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation Header -->
+    <nav>
+        <div class="logo">Sadia.Dev</div>
+        <ul class="nav-links">
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero / Header Section -->
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="gradient-text">Sadia Ishtiaq</span></h1>
+            <h2>Full Stack Developer & AI Enthusiast</h2>
+            <div class="hero-cta">
+                <a href="#about" class="btn btn-primary">About Me</a>
+                <a href="#projects" class="btn btn-secondary">View My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <div class="section-header">
+            <h2>About Me</h2>
+            <p>A brief introduction to my background and passion</p>
+        </div>
+        <div class="about-grid">
+            <div class="glass-card">
+                <h3>Profile</h3>
+                <p style="color: var(--text-muted); line-height: 1.7;">
+                    A passionate and motivated Computer Science graduate from Air University with a strong foundation in software development, full-stack web development, and artificial intelligence. Skilled in HTML, CSS, JavaScript, React.js, Node.js, and Python, with hands-on experience designing, developing, and deploying responsive web applications and AI-powered solutions. A quick learner with strong problem-solving abilities, eager to contribute technical expertise, adapt to new technologies, and deliver innovative, high-quality software solutions in a professional environment.
+                </p>
+            </div>
+            <div class="glass-card">
+                <h3>Contact & Info</h3>
+                <ul class="about-info-list">
+                    <li>
+                        <span class="label"><i class="fa-solid fa-envelope" style="color: var(--primary);"></i>
+                            Email</span>
+                        <span class="value"><a
+                                href="mailto:sadiaishtiaq123456789@gmail.com">sadiaishtiaq123456789@gmail.com</a></span>
+                    </li>
+                    <li>
+                        <span class="label"><i class="fa-solid fa-phone" style="color: var(--primary);"></i>
+                            Phone</span>
+                        <span class="value"><a href="tel:03208081070">03208081070</a></span>
+                    </li>
+                    <li>
+                        <span class="label"><i class="fa-brands fa-linkedin" style="color: var(--primary);"></i>
+                            LinkedIn</span>
+                        <span class="value"><a href="https://www.linkedin.com/in/sadia-ishtiaq-9a1466305/"
+                                target="_blank">sadia-ishtiaq</a></span>
+                    </li>
+                    <li>
+                        <span class="label"><i class="fa-brands fa-github" style="color: var(--primary);"></i>
+                            GitHub</span>
+                        <span class="value"><a href="https://github.com/Sadia-Ishtiaq"
+                                target="_blank">Sadia-Ishtiaq</a></span>
+                    </li>
+                    <li>
+                        <span class="label"><i class="fa-solid fa-location-dot" style="color: var(--primary);"></i>
+                            Location</span>
+                        <span class="value"><a href="https://www.google.com/maps/search/?api=1&query=Islamabad,+Pakistan" target="_blank">Islamabad, Pakistan</a></span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience">
+        <div class="section-header">
+            <h2>Work Experience</h2>
+            <p>My journey in the professional landscape</p>
+        </div>
+        <div class="glass-card">
+            <div class="exp-timeline">
+                <div class="exp-item">
+                    <div class="exp-header">
+                        <div>
+                            <h3 class="exp-title">IT Intern</h3>
+                            <span class="exp-company">Pakistan Aeronautical Complex (PAC), Kamra</span>
+                        </div>
+                        <span class="exp-date">01 June 2025 – 08 August 2025</span>
+                    </div>
+                    <ul class="exp-details">
+                        <li>Completed professional hands-on IT training in the PAC Air Base Factory IT Center.</li>
+                        <li>Gained hands-on experience in software installation, system maintenance, network
+                            troubleshooting, and cross-department IT support.</li>
+                        <li>Observed and documented robust IT infrastructure workflows in a secure aerospace and defense
+                            environment.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Projects Section -->
+    <section id="projects">
+        <div class="section-header">
+            <h2>Key Projects</h2>
+            <p>Some of the significant systems I have built</p>
+        </div>
+        <div class="projects-grid">
+            <!-- FYP Project -->
+            <div class="glass-card project-card">
+                <div class="project-img-placeholder">
+                    <i class="fa-solid fa-brain" style="font-size: 2.5rem; color: var(--primary);"></i>
+                </div>
+                <h3>AI-Driven Early Brain Tumor Detection System (Final Year Project)</h3>
+                <p class="project-desc">
+                    Developed an AI-powered web-based brain tumor detection and patient management system to assist healthcare professionals in the early detection of brain tumors from MRI scans. The system uses ResNet50 for tumor classification and YOLOv8 for tumor localization, enabling accurate analysis of MRI images. It also integrates a Google Gemini AI chatbot to provide intelligent assistance and answer user queries. Additional features include secure patient record management, MRI upload by lab assistants, automated report generation, and a dedicated doctor dashboard for reviewing diagnoses and managing patient information. The project was developed using Python, React.js, Node.js, HTML, CSS, and JavaScript.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">React.js</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">ResNet50</span>
+                    <span class="tech-tag">YOLOv8</span>
+                    <span class="tech-tag">Gemini AI</span>
+                    <span class="tech-tag">HTML5/CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+            </div>
+
+            <!-- Medical Report Chatbot -->
+            <div class="glass-card project-card">
+                <div class="project-img-placeholder">
+                    <i class="fa-solid fa-file-medical" style="font-size: 2.5rem; color: var(--secondary);"></i>
+                </div>
+                <h3>Medical Report Chatbot</h3>
+                <p class="project-desc">
+                    Developed an AI-powered medical report chatbot that enables users to upload laboratory and medical reports and receive clear, structured, and easy-to-understand explanations of their results. The chatbot leverages Google Gemini AI to simplify complex medical terminology, helping patients better understand their health information while improving accessibility and awareness. The application was built using Python, React.js, Node.js, HTML, CSS, and JavaScript, with a user-friendly interface for secure report upload and AI-generated responses.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">React.js</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Gemini AI</span>
+                    <span class="tech-tag">HTML5/CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+            </div>
+
+            <!-- Student Feedback Portal -->
+            <div class="glass-card project-card">
+                <div class="project-img-placeholder">
+                    <i class="fa-solid fa-users-rectangle" style="font-size: 2.5rem; color: var(--primary);"></i>
+                </div>
+                <h3>Student Feedback Portal</h3>
+                <p class="project-desc">
+                    Dynamic portal for submitting teacher and course reviews. Built using Django, featuring
+                    authentication, full form validation, interactive admin panels, and database storage.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">Django</span>
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">MySQL/SQLite</span>
+                </div>
+            </div>
+
+            <!-- Inventory Management System -->
+            <div class="glass-card project-card">
+                <div class="project-img-placeholder">
+                    <i class="fa-solid fa-boxes-stacked" style="font-size: 2.5rem; color: var(--secondary);"></i>
+                </div>
+                <h3>Inventory Management System</h3>
+                <p class="project-desc">
+                    A desktop application built in Python for product tracking, transaction management, and automated
+                    sales/inventory report generation using MySQL as backend.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Tkinter</span>
+                    <span class="tech-tag">MySQL</span>
+                </div>
+            </div>
+
+            <!-- Restaurant Website -->
+            <div class="glass-card project-card">
+                <div class="project-img-placeholder">
+                    <i class="fa-solid fa-utensils" style="font-size: 2.5rem; color: var(--primary);"></i>
+                </div>
+                <h3>Restaurant Website</h3>
+                <p class="project-desc">
+                    A fully responsive multi-page website featuring custom table bookings, menu carousels, testimonials,
+                    services, and dynamic layouts.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Bootstrap</span>
+                </div>
+            </div>
+
+            <!-- Ludo Game -->
+            <div class="glass-card project-card">
+                <div class="project-img-placeholder">
+                    <i class="fa-solid fa-gamepad" style="font-size: 2.5rem; color: var(--secondary);"></i>
+                </div>
+                <h3>Ludo Game (Operating System)</h3>
+                <p class="project-desc">
+                    A multi-process C/C++ game developed on Ubuntu demonstrating advanced OS concepts like IPC
+                    (Inter-Process Communication), shared memory, and synchronization.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">C/C++</span>
+                    <span class="tech-tag">Ubuntu/Linux</span>
+                    <span class="tech-tag">System Calls</span>
+                </div>
+            </div>
+
+            <!-- Mini-C Compiler -->
+            <div class="glass-card project-card">
+                <div class="project-img-placeholder">
+                    <i class="fa-solid fa-file-code" style="font-size: 2.5rem; color: var(--primary);"></i>
+                </div>
+                <h3>Mini-C Compiler (Compiler Construction Semester Project)</h3>
+                <p class="project-desc">
+                    Developed a Mini-C Compiler from scratch using Python, implementing core compiler phases including Lexical, Syntax, and Semantic Analysis, Code Optimization, and Program Execution. Built an interactive desktop application to visualize each compilation phase and perform error detection, token generation, syntax validation, and code execution.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Lexical Analysis</span>
+                    <span class="tech-tag">Syntax & Semantic Analysis</span>
+                    <span class="tech-tag">Code Optimization</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="section-header">
+            <h2>Technical Skills</h2>
+            <p>My toolbox of languages, technologies, and frameworks</p>
+        </div>
+        <div class="skills-grid">
+            <!-- Languages Category -->
+            <div class="glass-card skill-card-cat">
+                <div class="skill-cat-header">
+                    <i class="fa-solid fa-code" style="color: var(--primary);"></i>
+                    <h3>Languages</h3>
+                </div>
+                <div class="skill-badges">
+                    <span class="skill-badge"><i class="fa-brands fa-python"></i> Python</span>
+                    <span class="skill-badge"><i class="fa-brands fa-js"></i> JavaScript</span>
+                    <span class="skill-badge"><i class="fa-brands fa-html5"></i> HTML5 / CSS3</span>
+                    <span class="skill-badge"><i class="fa-solid fa-database"></i> SQL</span>
+                    <span class="skill-badge"><i class="fa-solid fa-terminal"></i> C / C++</span>
+                </div>
+            </div>
+
+            <!-- Frameworks & Web Tech Category -->
+            <div class="glass-card skill-card-cat">
+                <div class="skill-cat-header">
+                    <i class="fa-solid fa-layer-group" style="color: var(--secondary);"></i>
+                    <h3>Frameworks & Web</h3>
+                </div>
+                <div class="skill-badges">
+                    <span class="skill-badge"><i class="fa-brands fa-react"></i> React.js</span>
+                    <span class="skill-badge"><i class="fa-brands fa-node-js"></i> Node.js</span>
+                    <span class="skill-badge"><i class="fa-solid fa-server"></i> Django</span>
+                    <span class="skill-badge"><i class="fa-solid fa-flask"></i> Flask</span>
+                    <span class="skill-badge"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
+                    <span class="skill-badge"><i class="fa-solid fa-wind"></i> Tailwind CSS</span>
+                    <span class="skill-badge"><i class="fa-solid fa-gears"></i> RESTful APIs</span>
+                    <span class="skill-badge"><i class="fa-solid fa-comments"></i> Socket.IO</span>
+                </div>
+            </div>
+
+            <!-- AI & Deep Learning Category -->
+            <div class="glass-card skill-card-cat">
+                <div class="skill-cat-header">
+                    <i class="fa-solid fa-brain" style="color: var(--primary);"></i>
+                    <h3>AI & Machine Learning</h3>
+                </div>
+                <div class="skill-badges">
+                    <span class="skill-badge"><i class="fa-solid fa-network-wired"></i> ResNet50</span>
+                    <span class="skill-badge"><i class="fa-solid fa-eye"></i> YOLOv8</span>
+                    <span class="skill-badge"><i class="fa-solid fa-robot"></i> Gemini AI</span>
+                    <span class="skill-badge"><i class="fa-solid fa-chart-line"></i> Scikit-Learn</span>
+                    <span class="skill-badge"><i class="fa-solid fa-microchip"></i> Deep Learning</span>
+                    <span class="skill-badge"><i class="fa-solid fa-language"></i> NLP</span>
+                </div>
+            </div>
+
+            <!-- Tools & Utilities Category -->
+            <div class="glass-card skill-card-cat">
+                <div class="skill-cat-header">
+                    <i class="fa-solid fa-screwdriver-wrench" style="color: var(--secondary);"></i>
+                    <h3>Tools & Utilities</h3>
+                </div>
+                <div class="skill-badges">
+                    <span class="skill-badge"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+                    <span class="skill-badge"><i class="fa-brands fa-docker"></i> Docker</span>
+                    <span class="skill-badge"><i class="fa-solid fa-file-pdf"></i> LaTeX / Docs</span>
+                    <span class="skill-badge"><i class="fa-brands fa-linux"></i> Linux / Ubuntu</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <div class="section-header">
+            <h2>Education</h2>
+            <p>My academic foundation</p>
+        </div>
+        <div class="glass-card edu-card">
+            <div class="edu-main">
+                <h3>Bachelor of Science in Computer Science</h3>
+                <div class="edu-sub">Air University, Kamra Campus</div>
+                <div class="edu-meta">Focus on AI, Web Engineering, and Core Operating System concepts.</div>
+            </div>
+            <div class="exp-date">2022 - 2026 (Graduated)</div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <div class="section-header">
+            <h2>Certifications</h2>
+            <p>Demonstrated achievements and continuous training (Click to view certificate)</p>
+        </div>
+        <div class="cert-grid">
+            <!-- PAC Kamra -->
+            <div class="glass-card cert-card" data-title="Training Certificate – PAC Kamra IT Center"
+                data-img="assets/cert-pac.jpg">
+                <div class="cert-img-container">
+                    <div class="cert-placeholder-content">
+                        <i class="fa-solid fa-award cert-icon"></i>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">Assets:
+                            <code>cert-pac.jpg</code></span>
+                    </div>
+                    <div class="view-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</div>
+                </div>
+                <h3>IT Internship Certificate</h3>
+                <span class="cert-issuer">PAC Kamra Air Base Factory</span>
+            </div>
+
+            <!-- Generative AI -->
+            <div class="glass-card cert-card" data-title="Certificate of Completion – Generative AI Course"
+                data-img="assets/cert-genai.jpg">
+                <div class="cert-img-container">
+                    <div class="cert-placeholder-content">
+                        <i class="fa-solid fa-brain cert-icon"></i>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">Assets:
+                            <code>cert-genai.jpg</code></span>
+                    </div>
+                    <div class="view-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</div>
+                </div>
+                <h3>Generative AI Course</h3>
+                <span class="cert-issuer">Completion Certificate</span>
+            </div>
+
+            <!-- Java Course -->
+            <div class="glass-card cert-card" data-title="Certificate of Completion – Java Programming Course"
+                data-img="assets/cert-java.jpg">
+                <div class="cert-img-container">
+                    <div class="cert-placeholder-content">
+                        <i class="fa-brands fa-java cert-icon"></i>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">Assets:
+                            <code>cert-java.jpg</code></span>
+                    </div>
+                    <div class="view-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</div>
+                </div>
+                <h3>Java Programming Course</h3>
+                <span class="cert-issuer">Completion Certificate</span>
+            </div>
+
+            <!-- Flutter Development -->
+            <div class="glass-card cert-card" data-title="Certificate of Completion – Basics of Flutter Development"
+                data-img="assets/cert-flutter.jpg">
+                <div class="cert-img-container">
+                    <div class="cert-placeholder-content">
+                        <i class="fa-solid fa-mobile-screen-button cert-icon"></i>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">Assets:
+                            <code>cert-flutter.jpg</code></span>
+                    </div>
+                    <div class="view-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</div>
+                </div>
+                <h3>Basics of Flutter Development</h3>
+                <span class="cert-issuer">Completion Certificate</span>
+            </div>
+
+            <!-- Air Robotronics -->
+            <div class="glass-card cert-card" data-title="Certificate of Participation – Air Robotronics Competition"
+                data-img="assets/cert-robotronics.jpg">
+                <div class="cert-img-container">
+                    <div class="cert-placeholder-content">
+                        <i class="fa-solid fa-robot cert-icon"></i>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">Assets:
+                            <code>cert-robotronics.jpg</code></span>
+                    </div>
+                    <div class="view-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</div>
+                </div>
+                <h3>Air Robotronics Competition</h3>
+                <span class="cert-issuer">Air University, Kamra</span>
+            </div>
+
+            <!-- Python Course -->
+            <div class="glass-card cert-card" data-title="Certificate of Completion – Python Programming Course"
+                data-img="assets/cert-python.jpg">
+                <div class="cert-img-container">
+                    <div class="cert-placeholder-content">
+                        <i class="fa-brands fa-python cert-icon"></i>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">Assets:
+                            <code>cert-python.jpg</code></span>
+                    </div>
+                    <div class="view-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</div>
+                </div>
+                <h3>Python Programming Course</h3>
+                <span class="cert-issuer">Completion Certificate</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Lightbox Overlay -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span id="lightbox-close" class="lightbox-close">&times;</span>
+            <img id="lightbox-image" src="" alt="Certificate View" style="display: none;">
+
+            <!-- Beautiful Dynamic Instruction Box for when image isn't uploaded yet! -->
+            <div id="lightbox-placeholder" class="lightbox-placeholder">
+                <i class="fa-solid fa-image"
+                    style="font-size: 3.5rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                <h2 id="lightbox-placeholder-title">Certificate Name</h2>
+                <p>You haven't uploaded the soft copy for this certificate yet!</p>
+                <div
+                    style="background: var(--bg-main); border: 1px dashed var(--border-color); padding: 1.2rem; border-radius: 8px; font-family: monospace; font-size: 0.9rem; margin-bottom: 1.5rem; line-height: 1.4; text-align: left; color: var(--text-main);">
+                    To show your certificate here:<br>
+                    1. Name your certificate image as shown in the card.<br>
+                    2. Save it inside the <strong style="color: var(--primary);">assets/</strong> folder.<br>
+                    3. Upload it when you deploy the site!
+                </div>
+                <button class="btn btn-secondary"
+                    onclick="document.getElementById('lightbox').classList.remove('active')">Got it!</button>
+            </div>
+
+            <div id="lightbox-title" class="lightbox-title"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Full Stack Web Developer &bull; AI Research</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
